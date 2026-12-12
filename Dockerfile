@@ -12,7 +12,7 @@ ENV GO111MODULE=on \
 RUN go build -a -o scapinoculars .
 
 # Now let's assemble the image
-FROM registry.access.redhat.com/hi/openscap:1.4.4
+FROM registry.access.redhat.com/hi/openscap:1.4.6
 ARG HASH=unknown
 ARG VERSION=unknown
 ENV BUILD_HASH=${HASH}
