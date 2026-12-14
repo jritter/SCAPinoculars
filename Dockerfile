@@ -1,5 +1,5 @@
 # We do a two stage build
-FROM registry.access.redhat.com/hi/go:1.27.0-builder as builder
+FROM registry.access.redhat.com/hi/go:1.27.5-builder as builder
 WORKDIR /build
 COPY . .
 
