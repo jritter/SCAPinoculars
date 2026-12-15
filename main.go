@@ -27,7 +27,8 @@ const reportsDirKey = "REPORT_DIR"
 const renderIntervalKey = "RENDER_INTERVAL"
 const reportsOutputKey = "REPORT_OUTPUT_DIR"
 const reportRetentionCountKey = "REPORT_RETENTION_COUNT"
-const defaultReportRetentionCount = 3
+// defaultReportRetentionCount of 0 disables pruning (keeps all reports).
+const defaultReportRetentionCount = 0
 
 var reportDir = ""
 var reportOutputDir = ""
