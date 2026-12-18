@@ -10,6 +10,8 @@ scapinoculars:
     - ocp4-cis-node-master
   inputDir: /input
   outputDir: /output
+  # Number of newest reports to keep per target/profile. 0 disables pruning (default).
+  reportRetentionCount: 0
   outputPVC:
     create: true
     size: 8Gi
